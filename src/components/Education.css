@@ -1,0 +1,83 @@
+.edu-cert-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.column-title {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-size: 1.8rem;
+  margin-bottom: 2.5rem;
+  color: var(--text-primary);
+}
+
+.column-title .icon {
+  color: var(--accent-primary);
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--border-glass);
+}
+
+.timeline-item {
+  position: relative;
+  padding: 1.5rem;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -2rem;
+  top: 1.5rem;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  transform: translateX(-50%);
+  box-shadow: 0 0 10px var(--accent-primary);
+}
+
+.timeline-degree {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent-secondary);
+}
+
+.timeline-inst {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+}
+
+.timeline-date {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+}
+
+.timeline-details {
+  font-weight: 500;
+  color: var(--accent-primary);
+}
+
+@media (max-width: 768px) {
+  .edu-cert-container {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+}
