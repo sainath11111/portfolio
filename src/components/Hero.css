@@ -60,7 +60,7 @@
 .avatar-container {
   width: 350px;
   height: 350px;
-  border-radius: 30%;
+  border-radius: 50%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -73,11 +73,11 @@
 .avatar-container::before {
   content: '';
   position: absolute;
-  inset: -3px;
-  border-radius: 30%;
+  inset: -4px;
+  border-radius: 50%;
   background: var(--accent-gradient);
   z-index: -1;
-  opacity: 0.5;
+  opacity: 0.8;
 }
 
 .avatar-initials {
@@ -90,7 +90,9 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 30%;
+  object-position: center top;
+  border-radius: 50%;
+  border: 4px solid var(--bg-secondary);
 }
 
 @keyframes float {
