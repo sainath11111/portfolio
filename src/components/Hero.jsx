@@ -23,7 +23,7 @@ const Hero = () => {
             <Link to="projects" smooth={true} offset={-70} duration={500} className="btn btn-primary">
               View My Work <ArrowRight size={18} style={{ marginLeft: '8px' }} />
             </Link>
-            <a href="c:\Users\hp\OneDrive\Desktop\msc-cs\portfolio\sainath_zinjurde_dev.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline" download>
+            <a href="/Sainath_Zinjurde_Resume.pdf" target="_blank" rel="noopener noreferrer" className="btn btn-outline" download="Sainath_Zinjurde_Resume.pdf">
               Download Resume <Download size={18} style={{ marginLeft: '8px' }} />
             </a>
           </div>
